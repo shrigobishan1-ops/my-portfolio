@@ -353,11 +353,23 @@ main {
     transform: translateY(-3px);
     color: #ffffff;
 }
+
+nav {
+    position: sticky;
+    top: 20px;
+    width: 180px;
+    flex-shrink: 0;
+}
+
+main{
+    flex-grow: 1;
+}
+
     
 
 .footer {
     font-size: 20px;
     margin-top: 20px;  
-    color: white; 
+    color: rgb(244, 234, 234); 
 }
 
