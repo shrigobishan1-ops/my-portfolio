@@ -7,6 +7,12 @@ body {
     text-align: right;
 }
 
+
+html {
+    scroll-behavior: smooth;
+}
+
+
 .highlight {
     color: rgb(114, 13, 190);
     font-size: 18px;
