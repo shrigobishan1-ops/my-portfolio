@@ -4,6 +4,7 @@
         <link rel="icon" type="image/png" href="icons8-portfolio-64.png">
         <title>My Portfolio</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script> 
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     </head>
@@ -17,6 +18,9 @@
          <img src="favicon2.png" alt="Profile Picture" class="profile-pic">
 
         </header>
+
+        <button class="motivation-button" onclick="showMotivation()" type="button">Show Motivation</button>
+        <p class="motivation-message" aria-live="polite"></p>
 
 
         <main>
@@ -109,7 +113,7 @@
 
 
             <section id="projects">
-                <h2 class="projects">Project 01</h2>
+                <article><h2 class="projects">Project 01</h2>
                 
                     <div class="project-card">
 
@@ -120,15 +124,17 @@
                         </a>
 
                     
-                    </div>
-                  <h2 class="projects">Project 02</h2>
+                    </div></article>
+
+
+                  <article><h2 class="projects">Project 02</h2>
                   <div class="project-card">
                         <h3 class="project02-title">Kraze-Gear Webpage</h3>
                         <p class="project02-description">This is a demo webpage for Kraze-Gear, demonstrating my ability to create engaging user interfaces.</p>
                         <a href="projects/KRAZE%20GEAR%20web/index.html" target="_blank" rel="noopener">View Kraze-Gear Project
                             <img src="pj2.1.png" alt="Project 02 Image" class="project-image">
                         </a>
-                    </div>
+                    </div></article>
             </section>
 
             <section id="GITHUB">
